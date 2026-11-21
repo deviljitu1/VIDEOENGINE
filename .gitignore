@@ -1,0 +1,11 @@
+node_modules/
+studio/.env
+studio/.env.*
+!studio/.env.example
+studio/out/
+studio/.models/
+studio/.venv-analysis/
+studio/.cache/
+studio/jobs/*/outputs/
+studio/jobs/*/private/
+studio/public/jobs/

@@ -1,0 +1,27 @@
+{
+  "assets": [
+    {
+      "verifiedOn": "2026-10-29",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "kind": "sound-effect",
+      "redistributionAllowed": true,
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "attribution": "Optional: Kenney",
+      "upstreamPath": "Barty-Bart/motion-graphics/skills/sound-effects/sfx/click/kenney-interface-click-001.ogg",
+      "path": "public/diagnostics/click.ogg",
+      "allowedUse": "technical test and commercial video use",
+      "sourceUrl": "https://kenney.nl/assets/interface-sounds",
+      "sha256": "2dada4dfa34e6c47a37599f1f94c8f77b6223d34e803ced0ac84e6f25cbf0431",
+      "id": "diagnostic-click"
+    },
+    {
+      "kind": "original-code-visual",
+      "license": "Project source; no third-party artwork",
+      "path": "src/Diagnostics.tsx",
+      "id": "diagnostic-chart",
+      "author": "Created for this workspace",
+      "allowedUse": "Technical validation only; no creative brief chosen"
+    }
+  ]
+}
