@@ -77,7 +77,7 @@ Use this when the user wants editable source, the video mixes generated footage 
 2. Build a scene-specific composition (follow `video-production` and `remotion-best-practices`), register it in `studio/src/JobCompositions.tsx`, and keep frame-driven timing taken from `storyboard.json`.
 3. Render, then run `npm run qa`. Fix the issues it finds and render again.
 
-Voice options for local finishing: ElevenLabs (`npm run voiceover`) for final commercial narration on a paid plan, or VoiceStudio for free local drafts, if installed. Check each voice model's licence before paid use.
+Voice options for local finishing: ElevenLabs (`npm run voiceover`) for final commercial narration on a paid plan, or the free local Kokoro voice (`npm run voice:local`) for drafts. Check each voice model's licence before paid use.
 
 ## Labels and rights
 

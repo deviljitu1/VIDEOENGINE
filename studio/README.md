@@ -2,7 +2,6 @@
 
 Reusable Codex-assisted Remotion source project. Give Codex an idea in plain language; it chooses the creative direction and produces the video. This is an agent workflow, not an unattended prompt API.
 
-
 ## Jobs
 
 Each production gets a record in `jobs/<slug>/` (`npm run job:new -- <slug>`) with media in `public/jobs/<slug>/`; job media is kept out of this public repo. Register job compositions in `src/JobCompositions.tsx`. `jobs/exposure-ep1/story.json` shows the character story format.
@@ -94,7 +93,6 @@ Measured on 21 Nov 2026 (i5-10400, 8 GB RAM, no GPU):
 **Hindi/Hinglish:** write Hindi voice lines in Devanagari, English trade words included (`एस्टिमेटेड या कन्फर्म्ड`). Romanised Hinglish ("hamara product") comes out garbled. A Whisper round-trip test recognised the Devanagari lines nearly word for word.
 
 Kokoro can't clone voices, and its expressiveness is below paid ElevenLabs. Use it for drafts, scratch tracks and simple narration. All of this is measured QA only; listen before publishing.
-
 
 ### Your own voice recording → video
 Record or generate the voice yourself and give me the file. The video is built to fit it:
