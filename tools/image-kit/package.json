@@ -1,0 +1,7 @@
+{
+  "name": "image-kit",
+  "private": true,
+  "type": "module",
+  "description": "Renders HTML slides to PNG (and a PDF for LinkedIn). Brand-neutral.",
+  "dependencies": { "playwright-core": "^1.50.0" }
+}

@@ -53,6 +53,7 @@ Pass the scope to every skill and agent you run: `brand=<slug>; platforms=<list>
 | A batch of ideas, or to update or list ideas | `/idea-bank` |
 | A script, caption, carousel, post or thread for a chosen idea | `/script-writer` |
 | A video made (Reel, short, ad) | `/make-video` (it hands the build to `video-director-pipeline` in ROOT) |
+| A carousel, image post, Story image, LinkedIn PDF carousel, quote card or product shot built | `/image-post` (copy via `/script-writer`, then the image style rotation and image-kit render) |
 | Get a finished piece ready to post | `/publish-pack` |
 | Versions for other platforms | `/repurpose`. This is the only skill that crosses platforms, and only to the platforms in scope or the ones the user names |
 | Numbers, Insights, "what worked", weekly or monthly review | `/analytics-review` |
