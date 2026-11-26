@@ -1,6 +1,6 @@
 # VIDEO ENGINE
 
-A brand-neutral content and video engine for Claude Code: **59 skills, 6 agents**, playbooks, platform packs, a 115-style video rotation and the tools that tie them together. It works for any number of brands or clients. No client data is stored here: each workspace keeps its own `brands/<slug>/` folders.
+A brand-neutral content and video engine for Claude Code: **60 skills, 6 agents**, playbooks, platform packs, a 115-style video rotation and the tools that tie them together. It works for any number of brands or clients. No client data is stored here: each workspace keeps its own `brands/<slug>/` folders.
 
 ## Install
 ```powershell
@@ -14,7 +14,7 @@ Skills refer to the workspace root as `<WORKSPACE>`: the folder that holds `cont
 
 ## What's inside
 ```
-skills/        59 skills (one folder each, SKILL.md inside)
+skills/        60 skills (one folder each, SKILL.md inside)
 agents/        6 agents
 content-head/  playbooks/  platforms/{instagram,linkedin,x}/  templates/brand/  tools/
 tools/         clients.ps1 (brands, projects, status)
@@ -39,7 +39,7 @@ skills-lock.json, THIRD-PARTY.md
 | `content-research` | Sourced research notes per brand and platform |
 
 ### Video building and direction
-`video-director-pipeline` (brief → concepts → storyboard → build → three motion reviews → QA → delivery), `motion-video-director`, `frameforge-director`, `video-shotcraft`, `video-editing-skill` (talking-head edits), `opus-motion` (motion library), `saas-motion-video`, `brag`, `brag-slim`, `huashu-design`, `reverse-any-video`, `media-use`, `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `remotion-to-hyperframes`, and the Remotion set (`remotion-best-practices`, `-captions`, `-create`, `-docs`, `-interactivity`, `-license`, `-maps`, `-markup`, `-multimedia`, `-render`, `-saas`, `-studio`, `-upgrade`).
+`video-director-pipeline` (brief → concepts → storyboard → build → three motion reviews → QA → delivery), `higgsfield-flow` (AI-generated scene-by-scene videos via the Higgsfield MCP), `motion-video-director`, `frameforge-director`, `video-shotcraft`, `video-editing-skill` (talking-head edits), `opus-motion` (motion library), `saas-motion-video`, `brag`, `brag-slim`, `huashu-design`, `reverse-any-video`, `media-use`, `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `remotion-to-hyperframes`, and the Remotion set (`remotion-best-practices`, `-captions`, `-create`, `-docs`, `-interactivity`, `-license`, `-maps`, `-markup`, `-multimedia`, `-render`, `-saas`, `-studio`, `-upgrade`).
 
 ### Video styles
 `lemo-opuscar` (styles 1–99), `anidoodle` (100–108), `mythology-folk-scroll`, `mythology-cutout-puppets`, `mythology-luminous-diorama`, `mythology-cinematic-cel`, `mythology-chibi-cartoon`, `mythology-painterly-storybook`, `mythology-pixel-art`. The full rotation is `content-head/playbooks/video-styles-list.md` (115 styles); the rules are in `video-styles.md`.

@@ -14,4 +14,4 @@ These skill folders come from other authors and keep their own licences (the lic
 | `video-editing-skill` | community skill | MIT |
 | `brag`, `brag-slim` | community skills built on Hyperframes | see the source |
 
-Everything else (the content-head skills, agents, playbooks, platform packs, templates and tools, plus `video-director-pipeline`, `motion-video-director`, `frameforge-director`, `opus-motion`, `saas-motion-video`, `sound-effects-sourcing`, `video-music-selection` and the `mythology-*` skills) belongs to this workspace.
+Everything else (the content-head skills, agents, playbooks, platform packs, templates and tools, plus `video-director-pipeline`, `motion-video-director`, `frameforge-director`, `opus-motion`, `saas-motion-video`, `higgsfield-flow`, `sound-effects-sourcing`, `video-music-selection` and the `mythology-*` skills) belongs to this workspace.
