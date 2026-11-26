@@ -1,0 +1,1 @@
+source: https://github.com/elevenlabs/skills @ 97478d1 (MIT), installed 2026-11-25

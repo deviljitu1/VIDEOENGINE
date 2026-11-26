@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Music Selection"
+  short_description: "Choose relevant music and preserve supplied audio"
+  default_prompt: "Use $video-music-selection to choose music that fits this video, preserving supplied voice and audio and confirming the soundtrack choice when needed."
