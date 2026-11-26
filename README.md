@@ -1,6 +1,6 @@
 # VIDEO ENGINE
 
-A brand-neutral content and video engine for Claude Code: **60 skills, 6 agents**, playbooks, platform packs, a 115-style video rotation and the tools that tie them together. It works for any number of brands or clients. No client data is stored here: each workspace keeps its own `brands/<slug>/` folders.
+A brand-neutral content and video engine for Claude Code: **63 skills, 6 agents**, playbooks, platform packs, a 198-style video rotation and the tools that tie them together. It works for any number of brands or clients. No client data is stored here: each workspace keeps its own `brands/<slug>/` folders.
 
 ## Install
 ```powershell
@@ -14,7 +14,7 @@ Skills refer to the workspace root as `<WORKSPACE>`: the folder that holds `cont
 
 ## What's inside
 ```
-skills/        60 skills (one folder each, SKILL.md inside)
+skills/        63 skills (one folder each, SKILL.md inside)
 agents/        6 agents
 content-head/  playbooks/  platforms/{instagram,linkedin,x}/  templates/brand/  tools/
 tools/         clients.ps1 (brands, projects, status)
@@ -42,7 +42,7 @@ skills-lock.json, THIRD-PARTY.md
 `video-director-pipeline` (brief → concepts → storyboard → build → three motion reviews → QA → delivery), `higgsfield-flow` (AI-generated scene-by-scene videos via the Higgsfield MCP), `motion-video-director`, `frameforge-director`, `video-shotcraft`, `video-editing-skill` (talking-head edits), `opus-motion` (motion library), `saas-motion-video`, `brag`, `brag-slim`, `huashu-design`, `reverse-any-video`, `media-use`, `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `remotion-to-hyperframes`, and the Remotion set (`remotion-best-practices`, `-captions`, `-create`, `-docs`, `-interactivity`, `-license`, `-maps`, `-markup`, `-multimedia`, `-render`, `-saas`, `-studio`, `-upgrade`).
 
 ### Video styles
-`lemo-opuscar` (styles 1–99), `anidoodle` (100–108), `mythology-folk-scroll`, `mythology-cutout-puppets`, `mythology-luminous-diorama`, `mythology-cinematic-cel`, `mythology-chibi-cartoon`, `mythology-painterly-storybook`, `mythology-pixel-art`. The full rotation is `content-head/playbooks/video-styles-list.md` (115 styles); the rules are in `video-styles.md`.
+`lemo-opuscar` (styles 1–99), `anidoodle` (100–108 and 191–196), `saas-motion-video` with saas-motion-kit's themes (116–190), `manim-composer` + `manimce-best-practices` + `manimgl-best-practices` (114, 3Blue1Brown-style maths), `mythology-folk-scroll`, `mythology-cutout-puppets`, `mythology-luminous-diorama`, `mythology-cinematic-cel`, `mythology-chibi-cartoon`, `mythology-painterly-storybook`, `mythology-pixel-art`. The full rotation is `content-head/playbooks/video-styles-list.md` (198 styles); the rules are in `video-styles.md`.
 
 ### Sound and voice
 `sound-effects-sourcing` (free CC0 SFX), `video-music-selection`, and the ElevenLabs set (needs an ElevenLabs key; set it up with `onboarding` or `setup-api-key`): `text-to-speech`, `speech-to-text`, `sound-effects`, `music`, `dubbing`, `voice-changer`, `voice-isolator`.

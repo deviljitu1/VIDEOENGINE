@@ -3,7 +3,7 @@
 Every video uses the **next unused style** for that brand, in list order. A style is never repeated until the brand has used all of them, and then the next round starts.
 
 ## The master list
-The 115 styles are in `video-styles-list.md` (this folder), with the skill that builds each one. The list order is the rotation order for every brand. No brand's sheet is needed.
+The 198 styles are in `video-styles-list.md` (this folder), with the skill that builds each one. The list order is the rotation order for every brand. No brand's sheet is needed.
 
 ## Where each brand's position lives
 - **A brand with its own sheet** (`content.sheetTabs.styles` set in client.json): use that tab's status column. The next style is the row marked **Next up**. Set it to **In progress** when the build starts, and to **Done** (with round, piece, date, file path) at delivery. Then mark the next unused row **Next up**.

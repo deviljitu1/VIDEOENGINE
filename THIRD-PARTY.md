@@ -12,6 +12,8 @@ These skill folders come from other authors and keep their own licences (the lic
 | `remotion-*` (13) | Remotion's agent skills; Remotion itself has its own licence (`remotion-license`) | see `remotion-license` |
 | `text-to-speech`, `speech-to-text`, `sound-effects`, `music`, `dubbing`, `voice-changer`, `voice-isolator`, `onboarding`, `setup-api-key` | ElevenLabs agent skills | MIT |
 | `video-editing-skill` | community skill | MIT |
+| `manim-composer`, `manimce-best-practices`, `manimgl-best-practices` | github.com/adithya-s-k/manim_skill | MIT |
+| `tools/saas-motion-kit/` (101 themes, used for styles 116–190) | github.com/tugrawork-creator/saas-motion-kit | MIT |
 | `brag`, `brag-slim` | community skills built on Hyperframes | see the source |
 
 Everything else (the content-head skills, agents, playbooks, platform packs, templates and tools, plus `video-director-pipeline`, `motion-video-director`, `frameforge-director`, `opus-motion`, `saas-motion-video`, `higgsfield-flow`, `sound-effects-sourcing`, `video-music-selection` and the `mythology-*` skills) belongs to this workspace.
