@@ -7,6 +7,8 @@ Choose the requested style before selecting a provider. User scripts, references
 | [Roblox storytime](roblox-storytime.md) | In This Town narration, suspense, curiosity beats and reveal effects |
 | [Broadcast baritone](broadcast-baritone.md) | Warm cinematic narration with steady momentum and half-second pauses |
 
+The approved Last Bus production includes a [timestamped shot list and CapCut caption settings](../references/last-bus-edit-plan.md).
+
 ## Add a style
 
 Create one Markdown file in this folder and add its link to this catalog. Include the following sections.

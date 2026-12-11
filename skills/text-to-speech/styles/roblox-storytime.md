@@ -10,6 +10,12 @@ The user described the original recipe as ElevenLabs Adam with a 1.3× speed-up 
 
 The latest accepted direction favors a deep, warm American baritone with controlled forward momentum. Preserve that depth by default. Offer the pitch-raising 1.3× variant only when specifically requested. The brighter sped-up take received lower user preference than the broadcast baritone.
 
+## Approved Last Bus mix
+
+The user approved The-Last-Bus-broadcast-mix as the final audio and accepted the driver's slightly ironic lift on the last line. The measured WAV duration is 29.728 seconds. Preserve this approved delivery when assembling visuals. Further voice or pitch edits require a new user request.
+
+Use the [Last Bus shot list and CapCut captions](../references/last-bus-edit-plan.md) for this production. Its timings belong to the approved broadcast mix. Record an asset filename, measured duration and checksum when approving future takes so an older sped-up revision cannot silently replace the selected audio.
+
 ## Delivery and provider
 
 Start from [Broadcast baritone](broadcast-baritone.md). Keep crisp articulation, brief natural pauses before reveals, and approximately half a second between major story beats. Avoid accelerating the final twist enough to obscure its meaning.
@@ -20,7 +26,7 @@ For a deep, faster read, adjust tempo with pitch preservation. For an explicitly
 
 ## Dialogue and suspense
 
-For “See? He said downtown,” use a cold, restrained delivery and a falling ending on “downtown.” Leave a brief beat after “See?” and a half-second lead-in after the narrator looks in the mirror. Audition the phrase in context and regenerate when the ending sounds cheerful. Lowering the whole phrase does not itself fix upward inflection.
+For “See? He said downtown,” use a cold, restrained delivery and a falling ending on “downtown.” Leave a brief beat after “See?” and a half-second lead-in after the narrator looks in the mirror. For new takes, audition the phrase in context and regenerate if it misses the requested tone. An explicitly approved ironic or conversational ending takes precedence over this default. Lowering the whole phrase does not itself fix upward inflection.
 
 Preserve approved wording. Use beat boundaries from the new narration for every revision. The previously approved door and bass-drop times belong to their own audio versions and must be retimed when speech duration changes.
 
@@ -38,4 +44,4 @@ Apply [Broadcast storytelling](../references/broadcast-storytelling.md) for voic
 
 ## Acceptance
 
-Listen for deep narrator tone, a downward final delivery, clean reveal pauses, and stable ambience through stressed syllables. Compare at matched loudness. Measure clipping, true peak, duration and voice-to-bed balance. If listening is unavailable, report that perceptual similarity remains unverified. Retain clean and mixed exports when requested.
+Listen for deep narrator tone, the approved final delivery, clean reveal pauses, and stable ambience through stressed syllables. Compare at matched loudness. Measure clipping, true peak, duration and voice-to-bed balance. If listening is unavailable, report that perceptual similarity remains unverified. Retain clean and mixed exports when requested.
