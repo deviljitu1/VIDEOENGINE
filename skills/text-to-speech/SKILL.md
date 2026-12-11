@@ -1,16 +1,19 @@
 ---
 name: text-to-speech
-description: Convert text to speech using ElevenLabs voice AI. Use when generating audio from text, creating voiceovers, building voice apps, or synthesizing speech in 90+ languages.
+description: Generate voiceovers with selectable voice styles, including Roblox storytime and cinematic broadcast narration, using an available speech provider. Use when generating audio from text, creating voiceovers, building voice apps, or synthesizing speech in 90+ languages.
 license: MIT
-compatibility: Requires internet access and an ElevenLabs API key (ELEVENLABS_API_KEY).
-metadata: {"openclaw": {"requires": {"env": ["ELEVENLABS_API_KEY"]}, "primaryEnv": "ELEVENLABS_API_KEY"}}
+compatibility: ElevenLabs requires internet access and ELEVENLABS_API_KEY. Local Kokoro or Qwen workflows require their installed runtimes and model files.
 ---
 
-# ElevenLabs Text-to-Speech
+# Voice and Text-to-Speech
 
-Generate natural speech from text - supports 90+ languages, multiple models for quality vs latency tradeoffs. Examples default to `eleven_v4`, the latest and highest-quality model.
+Choose a performance style from the [voice style catalog](styles/README.md), then select an available provider. The API examples below use ElevenLabs. Verify current model availability for the selected account before synthesis.
 
-> **Setup, before writing any code:** if `ELEVENLABS_API_KEY` isn't set for this project, run `npx -y @elevenlabs/cli@latest onboard init` from the app's folder first and follow what it prints: it signs the user in and stores a key for the project, so nobody copies one by hand. Otherwise see the [Installation Guide](references/installation.md). For JavaScript, use `@elevenlabs/*` packages only.
+> **ElevenLabs setup, when this provider is selected:** if `ELEVENLABS_API_KEY` isn't set for this project, run `npx -y @elevenlabs/cli@latest onboard init` from the app's folder first and follow what it prints: it signs the user in and stores a key for the project, so nobody copies one by hand. Otherwise see the [Installation Guide](references/installation.md). For JavaScript, use `@elevenlabs/*` packages only.
+
+## Storytelling voice direction
+
+For Roblox, “reblox,” or “In This Town,” load [Roblox storytime](styles/roblox-storytime.md). For other requests, choose from the [voice style catalog](styles/README.md). Apply the shared [broadcast performance and mixing guidance](references/broadcast-storytelling.md) as appropriate.
 
 ## Quick Start
 

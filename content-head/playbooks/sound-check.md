@@ -33,6 +33,7 @@ python "<WORKSPACE>/content-head/tools/sound_check.py" <final.mp4> [--vo vo.wav]
 
 ## Fixes for common problems
 - **Too loud or too quiet:** run a two-pass `loudnorm` to I=−14, TP=−1.5, LRA=7. Measure first, then apply with `measured_*` values.
-- **Music fighting the voice:** sidechain-duck the music 8–12 dB under the voice (`sidechaincompress`), or lower the bed and lift it in the gaps.
+- **Music fighting the voice:** lower the bed first, or use gentle sidechain ducking only as needed for intelligibility. Smooth the release and check for audible dips on individual syllables.
+- **Compression pumping:** compress the voice stem before adding ambience. Reduce excessive low-frequency boost or gain reduction on heavy syllables, and keep final-bus limiting light. See [Broadcast storytelling](../../skills/text-to-speech/references/broadcast-storytelling.md) for the voice and mix review.
 - **SFX too bright:** low-pass at 6–8 kHz, drop it 4–6 dB, and cut any SFX for something not on screen.
 - **Dead air at the start:** trim the head, or start the music bed or room tone at frame 0.
