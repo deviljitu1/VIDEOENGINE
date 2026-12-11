@@ -8,21 +8,27 @@ The user supplied the original reference titled “in this town........ #roblox 
 
 The user described the original recipe as ElevenLabs Adam with a 1.3× speed-up and pitch correction off. This attribution remains user supplied. Confirm preset availability through the provider and audition against the reference before claiming a match.
 
-The latest accepted direction favors a deep, warm American baritone with controlled forward momentum. Preserve that depth by default. Offer the pitch-raising 1.3× variant only when specifically requested. The brighter sped-up take received lower user preference than the broadcast baritone.
+The latest user correction selects the faster, brighter curiosity mix as the preferred Roblox sound. Use its energetic narration, short reveal pauses and high curiosity accents as the default. [Broadcast baritone](broadcast-baritone.md) remains an independently selectable style.
 
 ## Approved Last Bus mix
 
-The user approved The-Last-Bus-broadcast-mix as the final audio and accepted the driver's slightly ironic lift on the last line. The measured WAV duration is 29.728 seconds. Preserve this approved delivery when assembling visuals. Further voice or pitch edits require a new user request.
+The current reference is The-Last-Bus-curiosity-mix.mp3. Its source WAV is 20.906438 seconds, stereo, 48 kHz, with SHA-256 4f0bfb394e8a11c23d3d15e58c9de8262687120da20a10bd30f1317f8b08f941. The user explicitly selected this audio after reviewing the broadcast version.
 
-Use the [Last Bus shot list and CapCut captions](../references/last-bus-edit-plan.md) for this production. Its timings belong to the approved broadcast mix. Record an asset filename, measured duration and checksum when approving future takes so an older sped-up revision cannot silently replace the selected audio.
+Preserve the selected sound when assembling visuals. Record the filename, duration and checksum with future approvals. The [earlier Last Bus edit plan](../references/last-bus-edit-plan.md) covers the 29.728-second broadcast variant only. Rebuild shot and caption timing against the curiosity mix before using that plan for the current production.
+
+## Curiosity mix settings
+
+The selected render used full-precision Kokoro Onyx narration and Fenrir driver dialogue. Narrator generation speed was 0.94 followed by a 1.3× playback resample. Driver segments used slower generation and a smaller 1.04× playback resample. An additional pitch-preserving 1.07× tempo edit increased energy across the performance, followed by pause adjustments and a slower final driver phrase. These are provenance settings for this render, not guaranteed timing for new scripts.
+
+Approximate effect positions in the selected mix are 6.70 and 6.81 seconds for the rising curiosity notes, 8.22 seconds for the door impact, 15.45 seconds for the bass drop, 15.53 seconds for the metallic reveal accent, and 17.35–18.18 seconds for the short tension riser. The bed dips briefly around 18.34–18.68 seconds before the driver. Retain the quiet synth bed and engine rumble. New scripts require effects aligned to their own speech beats.
 
 ## Delivery and provider
 
-Start from [Broadcast baritone](broadcast-baritone.md). Keep crisp articulation, brief natural pauses before reveals, and approximately half a second between major story beats. Avoid accelerating the final twist enough to obscure its meaning.
+Use a firm male narrator with bright, brisk storytime momentum and crisp articulation. Use short pauses that support the question, door warning and window reveal. Follow the selected reference's rhythm, and keep the final twist intelligible.
 
 ElevenLabs Adam can be used when available and selected. Local full-precision Kokoro Onyx is a tested approximation for narration, with Fenrir available for driver dialogue. Qwen VoiceDesign or Base requires verified model access and a successful generation before being reported as available. Explicitly label substitutions. A text prompt or model-size claim alone does not establish equivalent vocal identity or realism.
 
-For a deep, faster read, adjust tempo with pitch preservation. For an explicitly requested pitch-raising variant, resample playback at the requested factor and record that factor. At 1.3×, pitch rises by about 4.54 semitones, which can noticeably reduce perceived depth.
+For this Roblox preset, the selected reference includes pitch-raising resampling. Apply it during rendering and record the factor. Further tempo corrections can preserve pitch. For a separately requested broadcast baritone, preserve natural pitch. At 1.3×, pitch rises by about 4.54 semitones, which can noticeably reduce perceived depth.
 
 ## Dialogue and suspense
 
@@ -44,4 +50,4 @@ Apply [Broadcast storytelling](../references/broadcast-storytelling.md) for voic
 
 ## Acceptance
 
-Listen for deep narrator tone, the approved final delivery, clean reveal pauses, and stable ambience through stressed syllables. Compare at matched loudness. Measure clipping, true peak, duration and voice-to-bed balance. If listening is unavailable, report that perceptual similarity remains unverified. Retain clean and mixed exports when requested.
+Listen for the selected brighter narrator tone, the approved final delivery, clean reveal pauses, and stable ambience through stressed syllables. Compare at matched loudness. Measure clipping, true peak, duration and voice-to-bed balance. If listening is unavailable, report that perceptual similarity remains unverified. Retain clean and mixed exports when requested.

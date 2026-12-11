@@ -7,7 +7,7 @@ Choose the requested style before selecting a provider. User scripts, references
 | [Roblox storytime](roblox-storytime.md) | In This Town narration, suspense, curiosity beats and reveal effects |
 | [Broadcast baritone](broadcast-baritone.md) | Warm cinematic narration with steady momentum and half-second pauses |
 
-The approved Last Bus production includes a [timestamped shot list and CapCut caption settings](../references/last-bus-edit-plan.md).
+The current Roblox reference is the 20.906-second curiosity mix documented in [Roblox storytime](roblox-storytime.md). The [earlier shot list and CapCut settings](../references/last-bus-edit-plan.md) apply to the separate 29.728-second broadcast version and require retiming for the current reference.
 
 ## Add a style
 

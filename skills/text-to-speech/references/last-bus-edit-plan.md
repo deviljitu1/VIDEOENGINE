@@ -1,4 +1,6 @@
-# The Last Bus edit plan
+# The Last Bus broadcast edit plan
+
+This plan is retained for the earlier 29.728-second broadcast version. The user's current Roblox selection is the 20.906-second curiosity mix. Follow [Roblox storytime](../styles/roblox-storytime.md) for that selection and rebuild its visual timing from the selected audio.
 
 Build an original Roblox Studio scene around the approved broadcast narration. Deliver a vertical 1080 × 1920 video at 30 fps, ending with the audio tail around 29.73 seconds. This document supplies the shot plan and caption settings. Footage capture, caption alignment and the final video render remain production work.
 
